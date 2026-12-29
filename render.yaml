@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: topic11-tools-dashboard
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python dashboard.py
+    plan: free
